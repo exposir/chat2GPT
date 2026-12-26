@@ -35,4 +35,4 @@ Chat2GPT-Archive 是一个记录用户与 ChatGPT 对话的项目，其中包含
 
 ## 许可证
 
-本项目采用 [MIT 许可证](LICENSE)。
+本项目采用 [MITNC-1.1 许可证](LICENSE)。
