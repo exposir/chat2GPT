@@ -1,5 +1,7 @@
 # chat2GPT
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 本仓库旨在收藏和存储与 ChatGPT 的交流记录和文献资源，以便回顾、分享和进一步研究。
 
 ## 项目介绍
